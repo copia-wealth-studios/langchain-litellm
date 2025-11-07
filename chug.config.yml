@@ -1,0 +1,8 @@
+categories:
+  - feature
+  - chore
+  - bug
+changelog_file: CHANGELOG.md
+change_marker: '<!-- #changelog-release-automation-hook-do-not-remove -->'
+story_format: sc-{id}
+story_link_template: https://app.shortcut.com/copia/story/{id}
